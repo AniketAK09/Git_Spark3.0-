@@ -1,24 +1,26 @@
 import logo from './logo.svg';
 import './App.css';
 
+import NavBar from './components/NavBar';
+import TourCard from './components/TourCard';
+import TourCards from './components/TourCards';
+
+import card1 from './assert/img/card-australia.jpg'
+import card2 from './assert/img/card-london.jpg'
+
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+        <NavBar color={"bg-primary"} heading={"Bootstrap Style"}/>
+        <TourCard imageUrl={card1} name={"Australis"}/>
+        <TourCard imageUrl={card2} name={"London"}/>
+
+        <br/>
+        <br/>
+
+        <TourCards/>
+
+    </>
   );
 }
 
